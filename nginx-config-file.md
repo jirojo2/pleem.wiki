@@ -1,3 +1,24 @@
+Option A, current best
+```
+server {
+    listen 80;
+    server_name pleem.local;
+
+    root /home/josi/dev/eestec/pleem/public;
+    index index.php;
+
+    location / {
+            try_files $uri $uri/ /index.php?$args;
+    }
+
+    location ~ \.php$ {
+            fastcgi_pass unix:/var/run/php5-fpm.sock;
+            include fastcgi_params;
+    }
+}
+```
+
+Option B
 ```
 server {
     listen 80;
