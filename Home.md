@@ -2,7 +2,10 @@ Welcome to the pleem wiki!
 
 The objective for this webapp is to manage events and applications.
 
-Requirements:
+# E-R Model Diagram
+![E-R Model Diagram](https://raw.githubusercontent.com/jirojo2/pleem/master/doc/diagrams/pleem-er.png)
+
+# Requirements:
  - instance = event
  - members apply/register (profile, personal data, social? eestec.net profile?)
  - groups, made of members (set of members; owner should accept\invite them..), min/max size configurable
