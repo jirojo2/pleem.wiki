@@ -4,7 +4,7 @@ server {
     listen 80;
     server_name pleem.local;
 
-    root /home/josi/dev/eestec/pleem/public;
+    root /home/josi/dev/eestec/pleem/laravel/public;
     index index.php;
 
     location / {
@@ -23,7 +23,7 @@ Option B
 server {
     listen 80;
 
-    root /home/josi/dev/eestec/pleem/public;
+    root /home/josi/dev/eestec/pleem/laravel/public;
     index index.php index.html index.htm;
 
     server_name pleem.local;
