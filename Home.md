@@ -1,9 +1,26 @@
 Welcome to the pleem wiki!
 
-The objective for this webapp is to manage events and applications.
+The objective for this webapp is to manage events and applications, in particular the ECA5 edition.
 
 # E-R Model Diagram
 ![E-R Model Diagram](https://raw.githubusercontent.com/jirojo2/pleem/master/doc/diagrams/pleem-er.png)
+
+# How to install  
+1. Clone this repo  
+2. Go to `laravel/` folder  
+3. Execute `composer install`  
+4. Execute `cp .env.example .env && php artisan key:generate`  
+5. Create a database for this app in MySQL
+6. Modify .env with your MySQL settings  
+
+# How to run  
+### Option A) Setup NGINX  
+Create an vhost for this webapp in nginx settings (use the example config within this wiki)  
+### Option B) Use Laravel's artisan console
+Execute the following command in the `laravel` folder:
+```
+$ php artisan serve
+```
 
 # Requirements:
  - instance = event
