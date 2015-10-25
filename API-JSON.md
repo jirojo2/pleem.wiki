@@ -106,5 +106,51 @@ GET /api/v1/event/:eventId/group/:groupId
     }],
     "scores": []
 }
+```
 
+## Event  
+```json
+GET /api/v1/event
+
+{
+    "total": 2,
+    "per_page": 10,
+    "current_page": 1,
+    "last_page": 1,
+    "next_page_url": null,
+    "prev_page_url": null,
+    "from": 1,
+    "to": 2,
+    "data": [{
+        "id": "1",
+        "lc_id": "1",
+        "name": "Testing Android Competition",
+        "starts_at": "0000-00-00 00:00:00",
+        "ends_at": "0000-00-00 00:00:00",
+        "created_at": "-0001-11-30 00:00:00",
+        "updated_at": "-0001-11-30 00:00:00",
+        "lc": {
+            "id": "1",
+            "city": "International",
+            "country": "Eestec",
+            "created_at": "-0001-11-30 00:00:00",
+            "updated_at": "-0001-11-30 00:00:00"
+        }
+    }, {
+        "id": "2",
+        "lc_id": "1",
+        "name": "Another Event",
+        "starts_at": "0000-00-00 00:00:00",
+        "ends_at": "0000-00-00 00:00:00",
+        "created_at": "-0001-11-30 00:00:00",
+        "updated_at": "-0001-11-30 00:00:00",
+        "lc": {
+            "id": "1",
+            "city": "International",
+            "country": "Eestec",
+            "created_at": "-0001-11-30 00:00:00",
+            "updated_at": "-0001-11-30 00:00:00"
+        }
+    }]
+}
 ```
