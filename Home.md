@@ -13,6 +13,16 @@ The objective for this webapp is to manage events and applications, in particula
 5. Create a database for this app in MySQL
 6. Modify .env with your MySQL settings  
 
+# Setup database  
+To setup the DB structure:
+```
+$ php artisan migrate
+```
+To setup testing data:
+```
+$ php artisan db:seed
+```
+
 # How to run  
 ### Option A) Setup NGINX  
 Create an vhost for this webapp in nginx settings (use the example config within this wiki)  
